@@ -16,7 +16,5 @@ I build LLM products and keep them running in production. Since 2024 I've worked
 - **Frontend:** React, Next.js, TypeScript
 - **Cloud:** Azure, AWS, Docker, Terraform, Bicep, GitHub Actions
 
-Most of my client work lives in private repositories. I'm happy to walk through architecture and code on a call.
-
 ### Contact
 samuelherrera034@gmail.com
